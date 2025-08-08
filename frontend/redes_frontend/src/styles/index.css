@@ -1,0 +1,105 @@
+/* src/styles/index.css */
+.content-card {
+  background: rgba(202, 240, 248, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: var(--border-radius-md);
+  padding: 70px 50px;
+  border: 3px solid rgba(144, 224, 239, 0.4);
+  box-shadow: var(--shadow-heavy);
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.content-card::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  border: 1px solid rgba(0, 180, 216, 0.3);
+  border-radius: var(--border-radius-sm);
+  pointer-events: none;
+}
+
+.main-title {
+  font-size: 4.5rem;
+  font-weight: bold;
+  color: var(--blue-crystal);
+  text-shadow: 0 6px 12px rgba(3, 4, 94, 0.8), 0 2px 4px rgba(0, 119, 182, 0.6);
+  animation: pulse 3s ease-in-out infinite alternate;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--blue-crystal);
+  text-shadow: 0 2px 4px rgba(3, 4, 94, 0.6);
+  margin-bottom: 3rem;
+}
+
+.decorative-line {
+  width: 200px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--blue-ultra-dark), var(--blue-ocean), var(--blue-sky), var(--blue-ice));
+  border-radius: 2px;
+  animation: shimmer 2s ease-in-out infinite;
+  margin: 0 auto 2rem auto;
+}
+
+.main-button {
+  background: linear-gradient(45deg, var(--blue-ultra-dark), var(--blue-ocean)) !important;
+  border: 3px solid var(--blue-ice) !important;
+  border-radius: var(--border-radius-lg) !important;
+  font-size: 1.4rem !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  letter-spacing: 3px !important;
+  color: var(--blue-crystal) !important;
+  box-shadow: var(--shadow-light) !important;
+  transition: var(--transition-smooth) !important;
+  animation: buttonGlow 3s ease-in-out infinite alternate;
+  position: relative;
+  overflow: hidden;
+  padding: 12px 40px !important;
+}
+
+.main-button:hover {
+  transform: translateY(-8px) scale(1.08) !important;
+  box-shadow: var(--shadow-medium) !important;
+  background: linear-gradient(45deg, var(--blue-ocean), var(--blue-sky)) !important;
+}
+
+.icon-container {
+  background: var(--blue-ultra-dark);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  border: 2px solid var(--blue-ice);
+  animation: bounce 2s infinite;
+}
+
+.icon-container--ocean {
+  background: var(--blue-ocean);
+  border: 2px solid var(--blue-crystal);
+  animation-delay: 0.7s;
+}
+
+.icon-container--sky {
+  background: var(--blue-sky);
+  border: 2px solid var(--blue-ice);
+  animation-delay: 1.4s;
+}
+
+.icons-wrapper {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}

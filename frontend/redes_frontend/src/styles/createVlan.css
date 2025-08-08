@@ -1,0 +1,253 @@
+/* src/styles/createVlan.css */
+.create-vlan-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--blue-ultra-dark) 0%, var(--blue-ocean) 35%, var(--blue-sky) 70%, var(--blue-ice) 100%);
+    padding: 2rem 0;
+}
+
+.create-vlan-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 0 1rem;
+}
+
+.create-vlan-title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--blue-crystal);
+    text-shadow: 0 4px 8px rgba(3, 4, 94, 0.6);
+    margin-bottom: 1rem;
+}
+
+.create-vlan-description {
+    font-size: 1.2rem;
+    color: var(--blue-ice);
+    margin-bottom: 0;
+}
+
+/* Tarjeta principal */
+.create-vlan-card {
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.create-vlan-card-header {
+    background: linear-gradient(135deg, var(--blue-ocean), var(--blue-sky));
+    border-bottom: none;
+    padding: 2rem;
+    text-align: center;
+}
+
+.create-vlan-card-header h4 {
+    color: white;
+    font-weight: 600;
+}
+
+.create-vlan-card-body {
+    padding: 2rem;
+}
+
+/* Secciones del formulario */
+.network-config-section {
+    background: rgba(202, 240, 248, 0.1);
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(0, 180, 216, 0.2);
+}
+
+.subnets-config-section {
+    background: rgba(144, 224, 239, 0.1);
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(0, 119, 182, 0.2);
+}
+
+.section-title {
+    color: var(--blue-ocean);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+/* Campos de formulario */
+.form-label {
+    font-weight: 600;
+    color: var(--blue-ultra-dark);
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.form-label-sm {
+    font-weight: 600;
+    color: var(--blue-ocean);
+    margin-bottom: 0.3rem;
+    font-size: 0.85rem;
+}
+
+.custom-input {
+    border: 2px solid rgba(0, 180, 216, 0.3);
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    font-family: 'Courier New', monospace;
+    transition: var(--transition-smooth);
+    background: white;
+}
+
+.custom-input:focus {
+    border-color: var(--blue-sky);
+    box-shadow: 0 0 0 0.2rem rgba(0, 180, 216, 0.25);
+    background: white;
+}
+
+.custom-input-sm {
+    border: 1px solid rgba(0, 119, 182, 0.3);
+    border-radius: 8px;
+    padding: 0.6rem 0.8rem;
+    transition: var(--transition-smooth);
+    background: white;
+}
+
+.custom-input-sm:focus {
+    border-color: var(--blue-ocean);
+    box-shadow: 0 0 0 0.15rem rgba(0, 119, 182, 0.25);
+    background: white;
+}
+
+/* Items de subred */
+.subnet-item-form {
+    background: white;
+    border: 1px solid rgba(0, 180, 216, 0.3);
+    border-radius: 12px;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    transition: var(--transition-fast);
+}
+
+.subnet-item-form:hover {
+    box-shadow: 0 4px 15px rgba(0, 180, 216, 0.15);
+}
+
+.subnet-header-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(0, 180, 216, 0.2);
+}
+
+.subnet-number {
+    font-weight: 600;
+    color: var(--blue-ocean);
+    font-size: 1rem;
+}
+
+.remove-subnet-btn {
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+/* Botones */
+.add-subnet-btn {
+    width: 100%;
+    border-radius: 25px;
+    padding: 0.8rem;
+    font-weight: 600;
+    border: 2px dashed var(--blue-sky);
+    color: var(--blue-ocean);
+    background: transparent;
+    transition: var(--transition-smooth);
+}
+
+.add-subnet-btn:hover {
+    background: var(--blue-sky);
+    border-color: var(--blue-sky);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid rgba(0, 180, 216, 0.1);
+}
+
+.cancel-btn {
+    border-radius: 25px;
+    padding: 0.8rem 2rem;
+    font-weight: 600;
+    transition: var(--transition-smooth);
+}
+
+.submit-btn {
+    border-radius: 25px;
+    padding: 0.8rem 2rem;
+    font-weight: 600;
+    transition: var(--transition-smooth);
+    box-shadow: 0 8px 25px rgba(40, 167, 69, 0.3);
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(40, 167, 69, 0.4);
+}
+
+/* Badge de total de hosts */
+.total-hosts-badge {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .create-vlan-title {
+        font-size: 2.5rem;
+    }
+    
+    .create-vlan-card-body {
+        padding: 1.5rem;
+    }
+    
+    .network-config-section,
+    .subnets-config-section {
+        padding: 1rem;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .cancel-btn,
+    .submit-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .create-vlan-container {
+        padding: 1rem 0;
+    }
+    
+    .create-vlan-header {
+        margin-bottom: 2rem;
+    }
+    
+    .create-vlan-title {
+        font-size: 2rem;
+    }
+}

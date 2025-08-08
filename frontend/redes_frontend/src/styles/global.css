@@ -1,0 +1,55 @@
+/* src/styles/globals.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+.main-container {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--blue-ultra-dark) 0%, var(--blue-ocean) 35%, var(--blue-sky) 70%, var(--blue-ice) 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+}
+
+.floating-element {
+  position: absolute;
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.floating-element--large {
+  top: 15%;
+  left: 8%;
+  width: 120px;
+  height: 120px;
+  background: rgba(0, 119, 182, 0.3);
+  border: 3px solid var(--blue-crystal);
+}
+
+.floating-element--xlarge {
+  top: 60%;
+  right: 10%;
+  width: 180px;
+  height: 180px;
+  background: rgba(3, 4, 94, 0.4);
+  border: 2px solid var(--blue-ice);
+  animation: float 8s ease-in-out infinite reverse;
+}
+
+.floating-element--medium {
+  top: 25%;
+  right: 25%;
+  width: 90px;
+  height: 90px;
+  background: rgba(0, 180, 216, 0.5);
+  border: 2px solid var(--blue-crystal);
+  animation: float 5s ease-in-out infinite;
+}

@@ -1,0 +1,23 @@
+/* src/styles/variables.css */
+:root {
+  /* Paleta de azules contrastantes */
+  --blue-ultra-dark: #03045e;
+  --blue-ocean: #0077b6;
+  --blue-sky: #00b4d8;
+  --blue-ice: #90e0ef;
+  --blue-crystal: #caf0f8;
+  
+  /* Tamaños */
+  --border-radius-sm: 25px;
+  --border-radius-md: 35px;
+  --border-radius-lg: 50px;
+  
+  /* Sombras */
+  --shadow-light: 0 15px 35px rgba(0, 119, 182, 0.4);
+  --shadow-medium: 0 20px 45px rgba(0, 180, 216, 0.6);
+  --shadow-heavy: 0 25px 50px rgba(3, 4, 94, 0.3);
+  
+  /* Transiciones */
+  --transition-smooth: all 0.4s ease;
+  --transition-fast: all 0.3s ease;
+}
